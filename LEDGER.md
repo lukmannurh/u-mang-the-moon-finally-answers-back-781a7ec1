@@ -92,3 +92,11 @@ Built and locally verified. NOT committed, pushed, bundled, or submitted — par
 ## Submission
 
 - (parent fills in: submission id, commit, repo, claim code, time)
+
+## Submission
+
+- Submission: 01a22020-6df3-70d6-a4c4-5629d0d92021
+- Commit: 46345bd80b7a8049abee6cb8304d944e0be85c5b
+- Repo: https://github.com/lukmannurh/u-mang-the-moon-finally-answers-back-781a7ec1
+- Claim code: AF-WXTF2-KX0WH-JEJZH-6P8YZ
+- Submitted: 2026-11-28T03:09:03.856Z (parent pipeline)
